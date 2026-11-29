@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+
+# Runtime data and secrets: never commit these
+data/orders.json
+data/orders.json.corrupt
+.streamlit/secrets.toml
